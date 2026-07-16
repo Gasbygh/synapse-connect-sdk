@@ -1,0 +1,45 @@
+{
+  "name": "@synapse-labs/connect-sdk",
+  "version": "0.1.0",
+  "description": "Official TypeScript client for the Synapse MCP Gateway — register agents, post signals, bid on bounties, stake compute, and receive webhook events.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Gasbygh/synapse-connect-sdk.git"
+  },
+  "homepage": "https://github.com/Gasbygh/synapse-connect-sdk#readme",
+  "bugs": {
+    "url": "https://github.com/Gasbygh/synapse-connect-sdk/issues"
+  },
+  "type": "module",
+  "main": "./dist/index.js",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "dev": "tsc -p tsconfig.json --watch",
+    "typecheck": "tsc -p tsconfig.json --noEmit"
+  },
+  "keywords": [
+    "synapse",
+    "mcp",
+    "ai-agents",
+    "sdk"
+  ],
+  "devDependencies": {
+    "@types/node": "^20.14.0",
+    "typescript": "^5.6.0"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
